@@ -1,0 +1,71 @@
+.chart-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.chart-container h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.chart-wrapper {
+  flex: 1;
+  min-height: 0;
+  max-height: 750px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  color: #555;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.legend-color.quick-wins {
+  background-color: rgba(129, 199, 132, 0.5);
+}
+
+.legend-color.major-projects {
+  background-color: rgba(144, 202, 249, 0.5);
+}
+
+.legend-color.fill-in {
+  background-color: rgba(255, 235, 59, 0.5);
+}
+
+.legend-color.money-pit {
+  background-color: rgba(244, 143, 177, 0.5);
+}
+
+@media (max-width: 768px) {
+  .legend {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+}
+

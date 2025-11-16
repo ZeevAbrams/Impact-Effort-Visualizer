@@ -1,0 +1,121 @@
+.concept-table-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.concept-table-container h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.table-wrapper {
+  flex: 1;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+}
+
+.concept-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.concept-table thead {
+  position: sticky;
+  top: 0;
+  background: #f5f5f5;
+  z-index: 1;
+}
+
+.concept-table th {
+  padding: 0.4rem 0.5rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.85rem;
+  border-bottom: 2px solid #ddd;
+  color: #555;
+}
+
+.concept-table th .hint {
+  font-size: 0.7rem;
+  font-weight: normal;
+  color: #888;
+}
+
+.concept-table td {
+  padding: 0.25rem 0.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.concept-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.col-id {
+  width: 60px;
+  text-align: center;
+  font-weight: 500;
+  color: #666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+.color-indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.col-name {
+  min-width: 250px;
+}
+
+.col-score {
+  width: 100px;
+  text-align: center;
+}
+
+.name-input {
+  width: 100%;
+  padding: 0.35rem;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-size: 0.85rem;
+  font-family: inherit;
+}
+
+.name-input:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.1);
+}
+
+.score-input {
+  width: 50px;
+  padding: 0.35rem;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-size: 0.85rem;
+  text-align: center;
+  font-family: inherit;
+}
+
+.score-input:focus {
+  outline: none;
+  border-color: #2196F3;
+  box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.1);
+}
+
+/* Remove spinner arrows from number inputs */
+.score-input::-webkit-inner-spin-button,
+.score-input::-webkit-outer-spin-button {
+  opacity: 1;
+}
+
